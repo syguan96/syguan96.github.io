@@ -4,27 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shanyan Guan - Academic Homepage</title>
+    <meta name="description" content="Shanyan Guan (官善琰), researcher at the vivo Imaging Department. AI photography, high-resolution image generation, video synthesis, and world models.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://syguan96.github.io/">
+    <meta property="og:title" content="Shanyan Guan - Academic Homepage">
+    <meta property="og:description" content="Researcher at the vivo Imaging Department. AI photography, high-resolution image generation, video synthesis, and world models.">
+    <meta property="og:image" content="https://syguan96.github.io/photo.jpg">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20fill='%231e56a0'/%3E%3Ctext%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20font-weight='700'%20fill='%23ffffff'%20text-anchor='middle'%3ESG%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </head>
 <body>
     <div class="container">
-        <header class="site-header">
-            <p class="header-kicker">Academic Homepage</p>
+        <header class="site-header" id="top">
+            <p class="header-kicker"><span class="type-out">Academic Homepage</span><span class="type-caret" aria-hidden="true">_</span></p>
             <div class="header-main">
                 <div class="name-group">
                     <h1 class="name">Shanyan Guan</h1>
                     <span class="name-zh">官善琰</span>
+                    <svg class="pixel-cam" viewBox="0 0 16 12" aria-hidden="true" focusable="false">
+                        <rect x="4" y="2" width="5" height="2" fill="#14213d"/>
+                        <rect x="1" y="3" width="2" height="1" fill="#1e56a0"/>
+                        <rect x="13" y="3" width="1" height="1" fill="#51cf66" class="cam-rec"/>
+                        <rect x="1" y="4" width="14" height="7" fill="#14213d"/>
+                        <rect x="6" y="5" width="5" height="5" fill="#ffd23f"/>
+                        <rect x="7" y="6" width="3" height="3" fill="#4dabf7"/>
+                        <rect x="7" y="6" width="1" height="1" fill="#eaf0f8"/>
+                        <rect x="12" y="5" width="2" height="2" fill="#ffd23f" class="cam-flash"/>
+                    </svg>
                 </div>
                 <nav class="site-nav" aria-label="Primary navigation">
                     <a href="#about">About</a>
                     <a href="#publications">Publications</a>
-                    <a href="#preprints">Preprints</a>
                     <a href="#talks">Talks</a>
-                    <a href="mailto:guanshanyan@icloud.com">Contact</a>
+                    <a href="Shanyan_Guan_CV.pdf">CV</a>
                 </nav>
             </div>
         </header>
+
+        <div class="film-strip" aria-hidden="true"></div>
 
         <main class="profile-layout">
             <aside class="profile-rail" aria-label="Profile summary">
@@ -44,8 +65,9 @@
                 </div>
 
                 <div class="rail-news">
-                    <p class="rail-news-title">News</p>
+                    <p class="rail-news-title">News <span class="badge-new">NEW!</span></p>
                     <ul>
+                        <li><span class="news-date">2026.12</span>Congratulations to <strong>Yu Cheng</strong> and <strong>Siyue Yao</strong> on the acceptance of <strong>Dynamic-in-Few-Step</strong> to AAAI 2027. <a href="https://arxiv.org/abs/2607.06631" target="_blank" rel="noopener noreferrer">[Paper]</a></li>
                         <li><span class="news-date">2026.10</span><strong>BluePixel</strong>, our native 4K agentic image editing system, is released. <a href="https://arxiv.org/abs/2610.19882" target="_blank" rel="noopener noreferrer">[Paper]</a> <a href="https://bluepixel.vivo.com.cn/bluepixel-model" target="_blank" rel="noopener noreferrer">[Demo]</a> <a href="https://tech.vivo.com/BluePixel" target="_blank" rel="noopener noreferrer">[Project]</a></li>
                     </ul>
                 </div>
@@ -59,16 +81,16 @@
         <section class="section" id="about">
             <h2 class="section-title">About</h2>
             <div class="section-body">
-                <p>I am currently a researcher at the <strong>vivo Imaging Department</strong>, where I work on AI photography R&amp;D. I received my Ph.D. from <strong>Shanghai Jiao Tong University</strong> in 2024, advised by Prof. Xiaokang Yang and Prof. Yunbo Wang, and my B.S. from <strong>Xidian University</strong> in 2017.</p>
-                <p>Over the years I have interned at Tencent XR, SenseTime, Tencent YouTu Lab, and miHoYo, working across computer vision, AIGC, and gaming.</p>
+                <p>I am currently a researcher at the <strong>vivo Imaging Department</strong>, where I work on AI photography R&amp;D. I want cameras that do more than record the world in front of them: my work brings generative models, from high-resolution image synthesis to video generation, into the imaging pipeline itself.</p>
+                <p>I received my Ph.D. from <strong>Shanghai Jiao Tong University</strong> in 2024, advised by Prof. Xiaokang Yang and Prof. Yunbo Wang, and my B.S. from <strong>Xidian University</strong> in 2017. Over the years I have interned at Tencent XR, SenseTime, Tencent YouTu Lab, and miHoYo, working across computer vision, AIGC, and gaming. That path left me caring equally about the mathematics inside a model and the experience it creates for the person holding the camera.</p>
                 <p><strong>Research interests:</strong> high-resolution image generation, video synthesis, and world models for next-generation computational photography.</p>
                 <div class="affiliation-logos" aria-label="Affiliations">
-                    <img src="images/logos/vivo.png" alt="vivo" title="vivo Imaging Department">
-                    <img class="logo-seal" src="images/logos/sjtu.png" alt="Shanghai Jiao Tong University" title="Shanghai Jiao Tong University">
-                    <img class="logo-seal" src="images/logos/xidian.png" alt="Xidian University" title="Xidian University">
-                    <img src="images/logos/tencent.png" alt="Tencent" title="Tencent">
-                    <img src="images/logos/sensetime.png" alt="SenseTime" title="SenseTime">
-                    <img src="images/logos/mihoyo.png" alt="miHoYo" title="miHoYo">
+                    <span class="logo-chip" title="vivo Imaging Department"><img src="images/logos/vivo.png" alt="vivo"></span>
+                    <span class="logo-chip" title="Shanghai Jiao Tong University"><img class="logo-seal" src="images/logos/sjtu.png" alt="Shanghai Jiao Tong University"></span>
+                    <span class="logo-chip" title="Xidian University"><img class="logo-seal" src="images/logos/xidian.png" alt="Xidian University"></span>
+                    <span class="logo-chip" title="Tencent"><img src="images/logos/tencent.png" alt="Tencent"></span>
+                    <span class="logo-chip" title="SenseTime"><img src="images/logos/sensetime.png" alt="SenseTime"></span>
+                    <span class="logo-chip" title="miHoYo"><img src="images/logos/mihoyo.png" alt="miHoYo"></span>
                 </div>
             </div>
         </section>
@@ -81,189 +103,184 @@
             
             <div class="pub-list">
                     <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/bluepixel.jpg" alt="BluePixel: Toward Native 4K Agentic Image Editing"><span class="thumb-tags"><span class="thumb-tag">Tech Report 2026</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>BluePixel: Toward Native 4K Agentic Image Editing</strong></p>
-                            <p class="pub-authors"><strong>Shanyan Guan</strong>, Shiyu Li, Xin Li, Zhizhou Chen, Yunzhe Xu, Yuehao Liu, Ruixue Shen, Shiju Zhang, Min Jin, Qiang Liu, Junbo Liu, Penggang Shi, Sheng Sun, Xiao Wang, Yong Zhang, Zhongang Qi, Wei Li, Chao Ma, Ying Tai, Yanhao Ge</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2610.19882">Paper</a> <a class="pub-doc-link" href="https://bluepixel.vivo.com.cn/bluepixel-model">Demo</a> <a class="pub-doc-link" href="https://tech.vivo.com/BluePixel">Project</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/rapd.png" alt="RaPD: Resolution-Agnostic Pixel Diffusion via Semantics-Enriched Implicit Representations"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2026</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>RaPD: Resolution-Agnostic Pixel Diffusion via Semantics-Enriched Implicit Representations</strong></p>
-                            <p class="pub-authors">Yanhao Ge, <strong>Shanyan Guan</strong>, Weihao Wang, Ying Tai, Mingyu You</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2605.15908">Paper</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/ssg.png" alt="Guiding a Diffusion Model by Swapping Its Tokens"><span class="thumb-tags"><span class="thumb-tag">CVPR 2026</span><span class="thumb-medal" title="Oral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6.5"/><polyline points="8.5 13.5 7 22 12 19.2 17 22 15.5 13.5"/></svg></span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>Guiding a Diffusion Model by Swapping Its Tokens</strong></p>
-                            <p class="pub-authors">Weijia Zhang, Yuehao Liu, <strong>Shanyan Guan</strong>, Wu Ran, Yanhao Ge, Wei Li, Chao Ma</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2604.08048">Paper</a> <a class="pub-doc-link" href="https://github.com/VISION-SJTU/SSG">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/vins.png" alt="VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset"><span class="thumb-tags"><span class="thumb-tag">CVPR 2026</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset</strong></p>
-                            <p class="pub-authors">Zhizhou Chen*, <strong>Shanyan Guan</strong>*, Zhanxin Gao, En Ci, Yanhao Ge, Wei Li, Zhenyu Zhang, Jian Yang, Ying Tai</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2605.23518">Paper</a> <a class="pub-doc-link" href="https://huggingface.co/datasets/openvivo/VINS-120K">HF Dataset</a> <a class="pub-doc-link" href="https://www.modelscope.cn/datasets/vivo/VINS-120K">ModelScope</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/octopus.png" alt="Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models"><span class="thumb-tags"><span class="thumb-tag">CVPR 2026</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models</strong></p>
-                            <p class="pub-authors">Yuehao Liu, <strong>Shanyan Guan</strong>, Weijia Zhang, Xuanming Shang, Yanhao Ge, Wei Li, Chao Ma</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2605.14938">Paper</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/learnir.png" alt="LearnIR: Learnable Posterior Sampling for Real-World Image Restoration"><span class="thumb-tags"><span class="thumb-tag">ICLR 2026</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>LearnIR: Learnable Posterior Sampling for Real-World Image Restoration</strong></p>
-                            <p class="pub-authors">Yihang Bao, Zhen Huang, <strong>Shanyan Guan</strong>, Songlin Yang, Yanhao Ge, Wei Li, Bukun Huang, Zengmin Xu</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://openreview.net/forum?id=aAb26aqU1E">Paper</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/agonicdreamer.png" alt="AgonicDreamer: Enhancing Multi-View Consistency in Text-to-3D Generation via Rectified Score Distillation"><span class="thumb-tags"><span class="thumb-tag">IEEE TIP 2026</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>AgonicDreamer: Enhancing Multi-View Consistency in Text-to-3D Generation via Rectified Score Distillation</strong></p>
-                            <p class="pub-authors">Yixuan Li, Feng Tian, <strong>Shanyan Guan</strong>, Yanhao Ge, Wei Li, Yichao Yan, Chao Ma, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://ieeexplore.ieee.org/abstract/document/11585937">Paper</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/ultrahr.png" alt="UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2025</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset</strong></p>
-                            <p class="pub-authors">Chen Zhao, En Ci, Yunzhe Xu, Tiehan Fan, <strong>Shanyan Guan</strong>, Yanhao Ge, Jian Yang, Ying Tai</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2510.20661">Paper</a> <a class="pub-doc-link" href="https://github.com/NJU-PCALab/UltraHR-100k">Dataset</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/dnd.png" alt="Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent"><span class="thumb-tags"><span class="thumb-tag">ICCV 2025</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent</strong></p>
-                            <p class="pub-authors">En Ci*, <strong>Shanyan Guan</strong>*, Yanhao Ge, Yilin Zhang, Wei Li, Jian Yang, Ying Zhenyu Zhang, Tai</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2508.20505">Paper</a> <a class="pub-doc-link" href="https://zhuanlan.zhihu.com/p/1945784172087051421">知乎</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/postedit.png" alt="PostEdit: Posterior Sampling for Efficient Zero-Shot Image Editing"><span class="thumb-tags"><span class="thumb-tag">ICLR 2025</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>PostEdit: Posterior Sampling for Efficient Zero-Shot Image Editing</strong></p>
-                            <p class="pub-authors">Feng Tian, Yixuan Li, Yichao Yan, <strong>Shanyan Guan</strong>, Yanhao Ge, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://openreview.net/forum?id=J8YWCBPgx7">Paper</a> <a class="pub-doc-link" href="https://github.com/TianFeng-AI/PostEdit">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img class="fit-contain" src="images/neuma.gif" alt="NeuMA: Neural Material Adaptor for Visual Grounding of Intrinsic Dynamics"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2024</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>NeuMA: Neural Material Adaptor for Visual Grounding of Intrinsic Dynamics</strong></p>
-                            <p class="pub-authors">Junyi Cao, <strong>Shanyan Guan</strong>†, Yanhao Ge, Wei Li, Xiaokang Yang, Chao Ma</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://openreview.net/pdf?id=AvWB40qXZh">Paper</a> <a class="pub-doc-link" href="https://github.com/XJay18/NeuMA">Code</a> <a class="pub-doc-link" href="https://xjay18.github.io/NeuMA_page/">Project</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/hybridbooth.png" alt="HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation"><span class="thumb-tags"><span class="thumb-tag">ECCV 2024</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation</strong></p>
-                            <p class="pub-authors"><strong>Shanyan Guan</strong>*, Yanhao Ge*, Ying Tai, Jian Yang, Wei Li, Mingyu You</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2410.08192">Paper</a> <a class="pub-doc-link" href="https://sites.google.com/view/hybridbooth">Project</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/cagenerf.png" alt="CageNeRF: Cage-based Neural Radiance Field for Generalized 3D Deformation and Animation"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2022</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>CageNeRF: Cage-based Neural Radiance Field for Generalized 3D Deformation and Animation</strong></p>
-                            <p class="pub-authors">Yicong Peng, Yichao Yan, Shengqi Liu, Yuhao Cheng, <strong>Shanyan Guan</strong>, Bowen Pan, Guangtao Zhai, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://openreview.net/forum?id=kUnHCGiILeU">Paper</a> <a class="pub-doc-link" href="https://github.com/PengYicong/CageNeRF">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img class="fit-contain" src="images/dynaboa.gif" alt="Out-of-Domain Human Mesh Reconstruction via Dynamic Bilevel Online Adaptation"><span class="thumb-tags"><span class="thumb-tag">T-PAMI 2022</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>Out-of-Domain Human Mesh Reconstruction via Dynamic Bilevel Online Adaptation</strong></p>
-                            <p class="pub-authors"><strong>Shanyan Guan</strong>, Jingwei Xu, Michelle Z He, Yunbo Wang, Bingbing Ni, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://ieeexplore.ieee.org/document/9842366/">Paper</a> <a class="pub-doc-link" href="https://sites.google.com/view/dynaboa">Project</a> <a class="pub-doc-link" href="https://github.com/syguan96/DynaBOA">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/ptseformer.png" alt="PTSEFormer: Progressive Temporal-Spatial Enhanced Transformer Towards Video Object Detection"><span class="thumb-tags"><span class="thumb-tag">ECCV 2022</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>PTSEFormer: Progressive Temporal-Spatial Enhanced Transformer Towards Video Object Detection</strong></p>
-                            <p class="pub-authors">Han Wang, Jun Tang, Xiaodong Liu, <strong>Shanyan Guan</strong>, Rong Xie, Li Song</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2209.02242">Paper</a> <a class="pub-doc-link" href="https://github.com/syguan96/PTSEFormer">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img class="fit-contain" src="images/neurofluid.gif" alt="NeuroFluid: Fluid Dynamics Grounding with Particle-Driven Neural Radiance Fields"><span class="thumb-tags"><span class="thumb-tag">ICML 2022</span><span class="thumb-medal thumb-medal--silver" title="Spotlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6.5"/><polyline points="8.5 13.5 7 22 12 19.2 17 22 15.5 13.5"/></svg></span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>NeuroFluid: Fluid Dynamics Grounding with Particle-Driven Neural Radiance Fields</strong></p>
-                            <p class="pub-authors"><strong>Shanyan Guan</strong>, Huayu Deng, Yunbo Wang, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2203.01762">Paper</a> <a class="pub-doc-link" href="https://syguan96.github.io/NeuroFluid/">Project</a> <a class="pub-doc-link" href="https://github.com/syguan96/NeuroFluid">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/boa.png" alt="Bilevel Online Adaptation for Out-of-Domain Human Mesh Reconstruction"><span class="thumb-tags"><span class="thumb-tag">CVPR 2021</span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>Bilevel Online Adaptation for Out-of-Domain Human Mesh Reconstruction</strong></p>
-                            <p class="pub-authors"><strong>Shanyan Guan</strong>*, Jingwei Xu*, Yunbo Wang, Bingbing Ni, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/pdf/2103.16449">Paper</a> <a class="pub-doc-link" href="https://sites.google.com/view/dynaboa/boa-cvpr-2021">Project</a> <a class="pub-doc-link" href="https://github.com/syguan96/BOA">Code</a></p>
-                        </div>
-                    </div>
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/actiontransfer.png" alt="Human Action Transfer Based on 3D Model Reconstruction"><span class="thumb-tags"><span class="thumb-tag">AAAI 2019</span><span class="thumb-medal" title="Oral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6.5"/><polyline points="8.5 13.5 7 22 12 19.2 17 22 15.5 13.5"/></svg></span></span></div>
-                        <div class="pub-body">
-                            <p class="pub-title"><strong>Human Action Transfer Based on 3D Model Reconstruction</strong></p>
-                            <p class="pub-authors"><strong>Shanyan Guan</strong>*, Shuo Wen*, Dexin Yang*, Bingbing Ni, Wendong Zhang, Jun Tang, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/4849">Paper</a></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Preprints -->
-        <section class="section section--pub" id="preprints">
-            <h2 class="section-title">Preprints</h2>
-            <div class="section-body">
-                <div class="pub-list pub-list--flat">
-                    <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/difs.png" alt="Dynamic-in-Few-Step: Unifying Dynamic Computation and Few-Step Distillation for Efficient Video Generation"><span class="thumb-tags"><span class="thumb-tag">arXiv 2026</span></span></div>
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/difs.png" alt="Dynamic-in-Few-Step: Unifying Dynamic Computation and Few-Step Distillation for Efficient Video Generation"><span class="thumb-tags"><span class="thumb-tag">AAAI 2027</span></span></div>
                         <div class="pub-body">
                             <p class="pub-title"><strong>Dynamic-in-Few-Step: Unifying Dynamic Computation and Few-Step Distillation for Efficient Video Generation</strong></p>
                             <p class="pub-authors">Yu Cheng, Siyue Yao, Zhongang Qi, <strong>Shanyan Guan</strong>, Wei Li, Fajie Yuan</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2607.06631">Paper</a></p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2607.06631">Paper</a></p>
                         </div>
                     </div>
                     <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/acelora.png" alt="ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing"><span class="thumb-tags"><span class="thumb-tag">arXiv 2026</span></span></div>
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/bluepixel.jpg" alt="BluePixel: Toward Native 4K Agentic Image Editing"><span class="thumb-tags"><span class="thumb-tag">Tech Report 2026</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>BluePixel: Toward Native 4K Agentic Image Editing</strong></p>
+                            <p class="pub-authors"><strong>Shanyan Guan</strong>, Shiyu Li, Xin Li, Zhizhou Chen, Yunzhe Xu, Yuehao Liu, Ruixue Shen, Shiju Zhang, Min Jin, Qiang Liu, Junbo Liu, Penggang Shi, Sheng Sun, Xiao Wang, Yong Zhang, Zhongang Qi, Wei Li, Chao Ma, Ying Tai, Yanhao Ge</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.19882">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://bluepixel.vivo.com.cn/bluepixel-model">Demo</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://tech.vivo.com/BluePixel">Project</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/rapd.png" alt="RaPD: Resolution-Agnostic Pixel Diffusion via Semantics-Enriched Implicit Representations"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2026</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>RaPD: Resolution-Agnostic Pixel Diffusion via Semantics-Enriched Implicit Representations</strong></p>
+                            <p class="pub-authors">Yanhao Ge, <strong>Shanyan Guan</strong>, Weihao Wang, Ying Tai, Mingyu You</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2605.15908">Paper</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/ssg.png" alt="Guiding a Diffusion Model by Swapping Its Tokens"><span class="thumb-tags"><span class="thumb-tag">CVPR 2026</span><span class="thumb-medal" title="Oral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6.5"/><polyline points="8.5 13.5 7 22 12 19.2 17 22 15.5 13.5"/></svg></span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>Guiding a Diffusion Model by Swapping Its Tokens</strong></p>
+                            <p class="pub-authors">Weijia Zhang, Yuehao Liu, <strong>Shanyan Guan</strong>, Wu Ran, Yanhao Ge, Wei Li, Chao Ma</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2604.08048">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/VISION-SJTU/SSG">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/vins.png" alt="VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset"><span class="thumb-tags"><span class="thumb-tag">CVPR 2026</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset</strong></p>
+                            <p class="pub-authors">Zhizhou Chen*, <strong>Shanyan Guan</strong>*, Zhanxin Gao, En Ci, Yanhao Ge, Wei Li, Zhenyu Zhang, Jian Yang, Ying Tai</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2605.23518">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://huggingface.co/datasets/openvivo/VINS-120K">HF Dataset</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://www.modelscope.cn/datasets/vivo/VINS-120K">ModelScope</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/octopus.png" alt="Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models"><span class="thumb-tags"><span class="thumb-tag">CVPR 2026</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models</strong></p>
+                            <p class="pub-authors">Yuehao Liu, <strong>Shanyan Guan</strong>, Weijia Zhang, Xuanming Shang, Yanhao Ge, Wei Li, Chao Ma</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2605.14938">Paper</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/learnir.png" alt="LearnIR: Learnable Posterior Sampling for Real-World Image Restoration"><span class="thumb-tags"><span class="thumb-tag">ICLR 2026</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>LearnIR: Learnable Posterior Sampling for Real-World Image Restoration</strong></p>
+                            <p class="pub-authors">Yihang Bao, Zhen Huang, <strong>Shanyan Guan</strong>, Songlin Yang, Yanhao Ge, Wei Li, Bukun Huang, Zengmin Xu</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://openreview.net/forum?id=aAb26aqU1E">Paper</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/agonicdreamer.png" alt="AgonicDreamer: Enhancing Multi-View Consistency in Text-to-3D Generation via Rectified Score Distillation"><span class="thumb-tags"><span class="thumb-tag">IEEE TIP 2026</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>AgonicDreamer: Enhancing Multi-View Consistency in Text-to-3D Generation via Rectified Score Distillation</strong></p>
+                            <p class="pub-authors">Yixuan Li, Feng Tian, <strong>Shanyan Guan</strong>, Yanhao Ge, Wei Li, Yichao Yan, Chao Ma, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://ieeexplore.ieee.org/abstract/document/11585937">Paper</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/ultrahr.png" alt="UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2025</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset</strong></p>
+                            <p class="pub-authors">Chen Zhao, En Ci, Yunzhe Xu, Tiehan Fan, <strong>Shanyan Guan</strong>, Yanhao Ge, Jian Yang, Ying Tai</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2510.20661">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/NJU-PCALab/UltraHR-100k">Dataset</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/dnd.png" alt="Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent"><span class="thumb-tags"><span class="thumb-tag">ICCV 2025</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent</strong></p>
+                            <p class="pub-authors">En Ci*, <strong>Shanyan Guan</strong>*, Yanhao Ge, Yilin Zhang, Wei Li, Jian Yang, Zhenyu Zhang, Ying Tai</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2508.20505">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://zhuanlan.zhihu.com/p/1945784172087051421">知乎</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/postedit.png" alt="PostEdit: Posterior Sampling for Efficient Zero-Shot Image Editing"><span class="thumb-tags"><span class="thumb-tag">ICLR 2025</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>PostEdit: Posterior Sampling for Efficient Zero-Shot Image Editing</strong></p>
+                            <p class="pub-authors">Feng Tian, Yixuan Li, Yichao Yan, <strong>Shanyan Guan</strong>, Yanhao Ge, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://openreview.net/forum?id=J8YWCBPgx7">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/TianFeng-AI/PostEdit">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img class="fit-contain" loading="lazy" decoding="async" src="images/neuma.gif" alt="NeuMA: Neural Material Adaptor for Visual Grounding of Intrinsic Dynamics"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2024</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>NeuMA: Neural Material Adaptor for Visual Grounding of Intrinsic Dynamics</strong></p>
+                            <p class="pub-authors">Junyi Cao, <strong>Shanyan Guan</strong>†, Yanhao Ge, Wei Li, Xiaokang Yang, Chao Ma</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://openreview.net/pdf?id=AvWB40qXZh">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/XJay18/NeuMA">Code</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://xjay18.github.io/NeuMA_page/">Project</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/hybridbooth.png" alt="HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation"><span class="thumb-tags"><span class="thumb-tag">ECCV 2024</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation</strong></p>
+                            <p class="pub-authors"><strong>Shanyan Guan</strong>*, Yanhao Ge*, Ying Tai, Jian Yang, Wei Li, Mingyu You</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2410.08192">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/hybridbooth">Project</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/cagenerf.png" alt="CageNeRF: Cage-based Neural Radiance Field for Generalized 3D Deformation and Animation"><span class="thumb-tags"><span class="thumb-tag">NeurIPS 2022</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>CageNeRF: Cage-based Neural Radiance Field for Generalized 3D Deformation and Animation</strong></p>
+                            <p class="pub-authors">Yicong Peng, Yichao Yan, Shengqi Liu, Yuhao Cheng, <strong>Shanyan Guan</strong>, Bowen Pan, Guangtao Zhai, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://openreview.net/forum?id=kUnHCGiILeU">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/PengYicong/CageNeRF">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img class="fit-contain" loading="lazy" decoding="async" src="images/dynaboa.gif" alt="Out-of-Domain Human Mesh Reconstruction via Dynamic Bilevel Online Adaptation"><span class="thumb-tags"><span class="thumb-tag">T-PAMI 2022</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>Out-of-Domain Human Mesh Reconstruction via Dynamic Bilevel Online Adaptation</strong></p>
+                            <p class="pub-authors"><strong>Shanyan Guan</strong>, Jingwei Xu, Michelle Z He, Yunbo Wang, Bingbing Ni, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://ieeexplore.ieee.org/document/9842366/">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/dynaboa">Project</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/syguan96/DynaBOA">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/ptseformer.png" alt="PTSEFormer: Progressive Temporal-Spatial Enhanced Transformer Towards Video Object Detection"><span class="thumb-tags"><span class="thumb-tag">ECCV 2022</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>PTSEFormer: Progressive Temporal-Spatial Enhanced Transformer Towards Video Object Detection</strong></p>
+                            <p class="pub-authors">Han Wang, Jun Tang, Xiaodong Liu, <strong>Shanyan Guan</strong>, Rong Xie, Li Song</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2209.02242">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/syguan96/PTSEFormer">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img class="fit-contain" loading="lazy" decoding="async" src="images/neurofluid.gif" alt="NeuroFluid: Fluid Dynamics Grounding with Particle-Driven Neural Radiance Fields"><span class="thumb-tags"><span class="thumb-tag">ICML 2022</span><span class="thumb-medal thumb-medal--silver" title="Spotlight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6.5"/><polyline points="8.5 13.5 7 22 12 19.2 17 22 15.5 13.5"/></svg></span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>NeuroFluid: Fluid Dynamics Grounding with Particle-Driven Neural Radiance Fields</strong></p>
+                            <p class="pub-authors"><strong>Shanyan Guan</strong>, Huayu Deng, Yunbo Wang, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2203.01762">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://syguan96.github.io/NeuroFluid/">Project</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/syguan96/NeuroFluid">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/boa.png" alt="Bilevel Online Adaptation for Out-of-Domain Human Mesh Reconstruction"><span class="thumb-tags"><span class="thumb-tag">CVPR 2021</span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>Bilevel Online Adaptation for Out-of-Domain Human Mesh Reconstruction</strong></p>
+                            <p class="pub-authors"><strong>Shanyan Guan</strong>*, Jingwei Xu*, Yunbo Wang, Bingbing Ni, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2103.16449">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/dynaboa/boa-cvpr-2021">Project</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://github.com/syguan96/BOA">Code</a></p>
+                        </div>
+                    </div>
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/actiontransfer.png" alt="Human Action Transfer Based on 3D Model Reconstruction"><span class="thumb-tags"><span class="thumb-tag">AAAI 2019</span><span class="thumb-medal" title="Oral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6.5"/><polyline points="8.5 13.5 7 22 12 19.2 17 22 15.5 13.5"/></svg></span></span></div>
+                        <div class="pub-body">
+                            <p class="pub-title"><strong>Human Action Transfer Based on 3D Model Reconstruction</strong></p>
+                            <p class="pub-authors"><strong>Shanyan Guan</strong>*, Shuo Wen*, Dexin Yang*, Bingbing Ni, Wendong Zhang, Jun Tang, Xiaokang Yang</p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://ojs.aaai.org/index.php/AAAI/article/view/4849">Paper</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="pub-subhead">Preprints</p>
+                <div class="pub-list pub-list--flat">
+                    <div class="pub-item">
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/acelora.png" alt="ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing"><span class="thumb-tags"><span class="thumb-tag">arXiv 2026</span></span></div>
                         <div class="pub-body">
                             <p class="pub-title"><strong>ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing</strong></p>
                             <p class="pub-authors">Yuehao Liu, Weijia Zhang, Xuanming Shang, Zhizhou Chen, Yanhao Ge, <strong>Shanyan Guan</strong>&dagger;, Chao Ma</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2605.14948">Paper</a></p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2605.14948">Paper</a></p>
                         </div>
                     </div>
 
                     <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/neoworld.png" alt="NeoWorld: Neural Simulation of Explorable Virtual Worlds via Progressive 3D Unfolding"><span class="thumb-tags"><span class="thumb-tag">arXiv 2025</span></span></div>
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/neoworld.png" alt="NeoWorld: Neural Simulation of Explorable Virtual Worlds via Progressive 3D Unfolding"><span class="thumb-tags"><span class="thumb-tag">arXiv 2025</span></span></div>
                         <div class="pub-body">
                             <p class="pub-title"><strong>NeoWorld: Neural Simulation of Explorable Virtual Worlds via Progressive 3D Unfolding</strong></p>
                             <p class="pub-authors">Yanpeng Zhao, <strong>Shanyan Guan</strong>, Yunbo Wang, Yanhao Ge, Wei Li, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2509.24441">Paper</a> <a class="pub-doc-link" href="https://zyp123494.github.io/NeoWorld.github.io/">Project</a></p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2509.24441">Paper</a> <a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://zyp123494.github.io/NeoWorld.github.io/">Project</a></p>
                         </div>
                     </div>
                     <div class="pub-item">
-                        <div class="pub-thumb"><img src="images/stylegan.png" alt="Collaborative Learning for Faster StyleGAN Embedding"><span class="thumb-tags"><span class="thumb-tag">arXiv 2019</span></span></div>
+                        <div class="pub-thumb"><img loading="lazy" decoding="async" src="images/stylegan.png" alt="Collaborative Learning for Faster StyleGAN Embedding"><span class="thumb-tags"><span class="thumb-tag">arXiv 2019</span></span></div>
                         <div class="pub-body">
                             <p class="pub-title"><strong>Collaborative Learning for Faster StyleGAN Embedding</strong></p>
                             <p class="pub-authors"><strong>Shanyan Guan</strong>, Ying Tai, Bingbing Ni, Feida Zhu, Feiyue Huang, Xiaokang Yang</p>
-                            <p class="pub-links"><a class="pub-doc-link" href="https://arxiv.org/abs/2007.01758">Paper</a></p>
+                            <p class="pub-links"><a class="pub-doc-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2007.01758">Paper</a></p>
                         </div>
                     </div>
                 </div>
@@ -295,12 +312,178 @@
         </main>
 
         <footer class="footer">
-            <p>Last updated: October 2026</p>
+            <p>Last updated: December 2026</p>
             <p class="visit-counter">
                 <span>Views <span id="busuanzi_value_site_pv">--</span></span>
                 <span>Visitors <span id="busuanzi_value_site_uv">--</span></span>
             </p>
+            <a class="back-top" href="#top">↑ Top</a>
         </footer>
     </div>
+    <script>
+        (function () {
+            var seq = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+            var i = 0;
+            var baseTitle = document.title;
+            document.addEventListener('keydown', function (e) {
+                var k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+                i = (k === seq[i]) ? i + 1 : (k === seq[0] ? 1 : 0);
+                if (i !== seq.length) return;
+                i = 0;
+                var on = document.body.classList.toggle('rainbow');
+                document.title = on ? '★ SHANYAN.GAL — 30 LIVES ★' : baseTitle;
+                var t = document.createElement('div');
+                t.className = 'konami-toast';
+                t.textContent = on ? '★ KONAMI! POWER-UP ACTIVATED ★' : 'POWER-DOWN. SEE YOU, SPACE COWBOY.';
+                document.body.appendChild(t);
+                requestAnimationFrame(function () { t.classList.add('show'); });
+                setTimeout(function () {
+                    t.classList.remove('show');
+                    setTimeout(function () { t.remove(); }, 300);
+                }, 2600);
+            });
+        })();
+
+        (function () {
+            if (!('IntersectionObserver' in window)) return;
+            var zones = [
+                ['#about', 'About'],
+                ['#publications', 'Publications'],
+                ['#talks', 'Talks'],
+                ['.rail-news', 'News'],
+                ['.contact', 'Contact'],
+                ['.affiliation-logos', 'Logos'],
+                ['.footer', 'Footer']
+            ];
+            var hud = document.createElement('div');
+            hud.className = 'db-hud';
+            hud.innerHTML = '<span class="db-label">DRAGON BALLS <span class="db-count">0/7</span></span><span class="db-row"></span>';
+            var row = hud.querySelector('.db-row');
+            zones.forEach(function () {
+                var b = document.createElement('span');
+                b.className = 'db-ball';
+                row.appendChild(b);
+            });
+            document.body.appendChild(hud);
+            var got = 0;
+            var done = false;
+            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            function fillSlot(slot) {
+                slot.classList.add('got');
+                got++;
+                hud.querySelector('.db-count').textContent = got + '/7';
+                if (reduce) {
+                    if (got === 7 && !done) { done = true; summon(); }
+                    return;
+                }
+                slot.classList.add('pop');
+                var s = slot.getBoundingClientRect();
+                var i;
+                for (i = 0; i < 5; i++) {
+                    var sp = document.createElement('span');
+                    sp.className = 'db-spark';
+                    sp.style.left = (s.left + s.width / 2 - 2) + 'px';
+                    sp.style.top = (s.top + s.height / 2 - 2) + 'px';
+                    sp.style.setProperty('--dx', (Math.random() * 48 - 24) + 'px');
+                    sp.style.setProperty('--dy', (Math.random() * -36 - 8) + 'px');
+                    document.body.appendChild(sp);
+                    requestAnimationFrame(function (node) {
+                        return function () { node.classList.add('go'); };
+                    }(sp));
+                    setTimeout(function (node) {
+                        return function () { node.remove(); };
+                    }(sp), 480);
+                }
+                var pop = document.createElement('span');
+                pop.className = 'db-pop';
+                pop.textContent = '+1';
+                pop.style.left = (s.right + 6) + 'px';
+                pop.style.top = (s.top - 6) + 'px';
+                document.body.appendChild(pop);
+                setTimeout(function () { pop.remove(); }, 800);
+                if (got === 7 && !done) { done = true; summon(); }
+            }
+
+            function summon() {
+                var base = document.title;
+                var show = function () {
+                    document.title = '★ 神龙已召唤 ★';
+                    var t = document.createElement('div');
+                    t.className = 'konami-toast';
+                    t.textContent = '★ 神龙出现！说出你的愿望 ★';
+                    document.body.appendChild(t);
+                    requestAnimationFrame(function () { t.classList.add('show'); });
+                    setTimeout(function () {
+                        t.classList.remove('show');
+                        document.title = base;
+                        setTimeout(function () { t.remove(); }, 300);
+                    }, 3200);
+                };
+                if (reduce) { show(); return; }
+                var stage = document.createElement('div');
+                stage.className = 'shenron-stage';
+                stage.innerHTML = '<div class="sr-cloud c1"></div><div class="sr-cloud c2"></div><div class="sr-lightning"></div><div class="sr-bolt l"></div><div class="sr-bolt r"></div><div class="sr-bolt l2"></div><div class="sr-aura"></div><span class="sr-eye left"></span><span class="sr-eye right"></span><div class="sr-final"></div>';
+                document.body.appendChild(stage);
+                requestAnimationFrame(function () { stage.classList.add('dark'); });
+                setTimeout(function () {
+                    stage.classList.add('zap1');
+                    document.body.classList.add('shake');
+                }, 500);
+                setTimeout(function () { stage.classList.add('zap2'); }, 1200);
+                setTimeout(function () { stage.classList.add('zap3'); }, 1900);
+                setTimeout(function () {
+                    stage.classList.add('eyes');
+                    stage.classList.add('rise');
+                    document.body.classList.remove('shake');
+                }, 2300);
+                setTimeout(function () { stage.classList.add('flash'); }, 4600);
+                setTimeout(function () {
+                    stage.classList.remove('dark');
+                    setTimeout(function () { stage.remove(); }, 600);
+                }, 4900);
+                setTimeout(show, 5300);
+            }
+
+            var db = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en, bi) {
+                    if (!en.isIntersecting) return;
+                    db.unobserve(en.target);
+                    var idx = -1;
+                    for (var i = 0; i < zones.length; i++) {
+                        if (en.target.matches(zones[i][0])) { idx = i; break; }
+                    }
+                    if (idx < 0 || row.children[idx].classList.contains('got')) return;
+                    setTimeout(function (slot) {
+                        return function () { fillSlot(slot); };
+                    }(row.children[idx]), bi * 120);
+                });
+            }, { threshold: 0.2 });
+            zones.forEach(function (z) {
+                var el = document.querySelector(z[0]);
+                if (el) db.observe(el);
+            });
+        })();
+
+        (function () {
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var lastY = window.scrollY;
+            var lastSpawn = 0;
+            window.addEventListener('scroll', function () {
+                var y = window.scrollY;
+                var dy = lastY - y;
+                lastY = y;
+                if (dy < 8) return;
+                var now = Date.now();
+                if (now - lastSpawn < 300) return;
+                lastSpawn = now;
+                var c = document.createElement('span');
+                c.className = 'nimbus';
+                c.style.top = (window.innerHeight * 0.35 + Math.random() * 120) + 'px';
+                document.body.appendChild(c);
+                setTimeout(function () { c.remove(); }, 800);
+            }, { passive: true });
+        })();
+    </script>
 </body>
 </html>
