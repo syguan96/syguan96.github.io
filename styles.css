@@ -267,17 +267,6 @@ a {
     text-decoration: underline;
 }
 
-.motto {
-    border-top: 6px solid var(--ink);
-    color: var(--ink);
-    font-family: var(--font-round);
-    font-size: 1.3rem;
-    font-weight: 600;
-    line-height: 1.45;
-    margin: 10px 0 0;
-    padding-top: 14px;
-}
-
 .content {
     min-width: 0;
 }
@@ -716,7 +705,7 @@ a {
     }
 
     .type-out {
-        width: 17ch;
+        width: 19ch;
         animation: none;
     }
 
@@ -756,7 +745,7 @@ a {
 }
 
 .type-out {
-    animation: type-in 1.9s steps(17) 0.2s forwards;
+    animation: type-in 1.9s steps(19) 0.2s forwards;
     display: inline-block;
     overflow: hidden;
     vertical-align: bottom;
@@ -839,7 +828,7 @@ body.rainbow .logo-chip {
 
 @keyframes type-in {
     to {
-        width: 17ch;
+        width: 19ch;
     }
 }
 
