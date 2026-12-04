@@ -271,9 +271,10 @@ a {
     border-top: 6px solid var(--ink);
     color: var(--ink);
     font-family: var(--font-round);
-    font-size: 1.15rem;
+    font-size: 1.3rem;
+    font-weight: 600;
     line-height: 1.45;
-    margin: 0;
+    margin: 10px 0 0;
     padding-top: 14px;
 }
 
@@ -645,9 +646,6 @@ a {
         grid-column: 2;
     }
 
-    .motto {
-        grid-column: 1 / -1;
-    }
 }
 
 @media (max-width: 620px) {
