@@ -478,6 +478,25 @@
                 setTimeout(function () { c.remove(); }, 800);
             }, { passive: true });
         })();
+
+        // Visitor counter baseline: busuanzi recorded 1572 views / 1325 visitors
+        // for this site (May-Dec 2026) before the switch to VerCount. Add the
+        // baseline on top of VerCount's own count; if VerCount is blocked or the
+        // dashboard later bakes in the history, remove this block.
+        (function () {
+            [['vercount_value_site_pv', 1572], ['vercount_value_site_uv', 1325]].forEach(function (pair) {
+                var el = document.getElementById(pair[0]);
+                if (!el) return;
+                var observer;
+                var apply = function () {
+                    var n = parseInt(el.textContent, 10);
+                    if (!isNaN(n)) { el.textContent = pair[1] + n; observer.disconnect(); }
+                };
+                observer = new MutationObserver(apply);
+                observer.observe(el, { childList: true, characterData: true, subtree: true });
+                apply();
+            });
+        })();
     </script>
 </body>
 </html>
